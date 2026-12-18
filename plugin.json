@@ -1,0 +1,17 @@
+{
+  "name": "pmg-jobs-to-be-done-jtbd-canvas",
+  "displayName": "Mapping Functional, Social, and Emotional Jobs-to-Be-Done (JTBD) (Lập bản đồ Jobs-to-Be-Done (JTBD) về công năng, xã hội và cảm xúc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-jobs-to-be-done-jtbd-canvas",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mapping Functional, Social, and Emotional Jobs-to-Be-Done (JTBD) | Lập bản đồ Jobs-to-Be-Done (JTBD) về công năng, xã hội và cảm xúc - Xây dựng khung Jobs-to-Be-Done (JTBD) và phân",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-jobs-to-be-done-jtbd-canvas (Lập bản đồ Jobs-to-Be-Done (JTBD) về công năng, xã hội và cảm xúc) to my current task",
+    "Validate inputs and checklist for pmg-jobs-to-be-done-jtbd-canvas"
+  ]
+}
